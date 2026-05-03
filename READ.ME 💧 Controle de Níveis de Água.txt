@@ -1,0 +1,6 @@
+  💧 Controle de Níveis de Água
+  📌 Descrição do Projeto
+
+Este projeto foi desenvolvido como parte das atividades do curso de Desenvolvimento de Sistemas. O objetivo é simular um sistema simples de monitoramento de um reservatório de água utilizando Python no terminal.
+
+O sistema exibe mensagens coloridas de acordo com o nível do reservatório, facilitando a visualização das condições de risco.
